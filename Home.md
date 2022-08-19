@@ -1,1 +1,2 @@
-Welcome to the amazon-clone wiki!
+# Welcome to the Amazon (clone) wiki!
+
