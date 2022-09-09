@@ -1,4 +1,5 @@
-## 1. Hosting site TBD
+## 1. Hosting site
+  * With the discontinuation of Heroku's free services, the hosting site is still to be determined.
 
 ## 2. User Authentication
   * Users can sign up for a regular or a seller account
