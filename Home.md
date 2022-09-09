@@ -4,7 +4,7 @@ This application will be a clone of Amazon (The e-commerce portion of it). Users
 
 ## [Feature List](https://github.com/willkee/amazon-clone/wiki/Feature-List)
 
-## Database Schema
+## [Database Schema](https://github.com/willkee/amazon-clone/wiki/Database-Schema)
 
 ## API Routes
 
